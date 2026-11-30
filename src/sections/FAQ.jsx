@@ -1,8 +1,8 @@
 // ─────────────────────────────────────────────────────────────────────────────
-// sections/FAQ.jsx — Domande Frequenti, Garibaldina 75 (versione italiana)
+// sections/FAQ.jsx: Domande Frequenti, Garibaldina 75 (versione italiana)
 //
 // File unico: dati (array qanda) + componente React.
-// Stile: usa le variabili CSS native del sito (index.css) — Inter / Plus
+// Stile: usa le variabili CSS native del sito (index.css), Inter / Plus
 // Jakarta Sans, accent blu, radius generosi. Nessun colore hardcoded.
 //
 // Coerenza obbligatoria con: FAQPage schema in index.html, blocco noscript,
