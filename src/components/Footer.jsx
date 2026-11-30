@@ -87,6 +87,7 @@ export default function Footer() {
         <hr style={style.divider} />
         <div style={style.bottom}>
           <span>&copy; {new Date().getFullYear()} {t.footer.copyright}</span>
+          <a href="https://www.aim-vns.com" style={{ color: 'rgba(255,255,255,0.4)' }}>Visibilità AI a cura di AI'm by VNS</a>
           <div style={style.switcher}>
             <a href="/privacy.html" style={{ color: 'rgba(255,255,255,0.4)', fontWeight: 500 }}>{t.footer.privacy}</a>
             <span>|</span>
